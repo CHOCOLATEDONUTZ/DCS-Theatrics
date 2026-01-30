@@ -1,4 +1,5 @@
 # DCS Theatrics
+Still in development and may have some issues and bugs
 
 A MOOSE-based Lua script that creates dynamic warzone ambiance around designated Areas of Operation (AO) in DCS World missions.
 
